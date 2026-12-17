@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "kind": "live",
-  "model_version": "live-elo-mkt@8a506e0ae",
-  "generated_at": "2026-12-17T03:26:10Z",
+  "model_version": "live-elo-mkt@94a0e8999",
+  "generated_at": "2026-12-17T10:18:44Z",
   "locked_at_utc": null,
   "tournament": "FIFA World Cup 26",
   "coverage": {
@@ -118,7 +118,7 @@
   "sources": [
     {
       "name": "fixtures",
-      "as_of": "2026-12-17T03:26:10Z",
+      "as_of": "2026-12-17T10:18:44Z",
       "stale": false
     },
     {
