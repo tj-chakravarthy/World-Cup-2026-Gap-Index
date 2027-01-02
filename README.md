@@ -55,7 +55,7 @@ breaks no ties. Everything else in the order is active; conduct updates when new
 pulled, once cards are entered.
 
 <!-- TOPBOARD:START -->
-Top of the board to win it: **Spain 100%, Algeria 0%, Australia 0%, Argentina 0%.** _(updated 2027-01-01 22:33 UTC)_
+Top of the board to win it: **Spain 100%, Algeria 0%, Australia 0%, Argentina 0%.** _(updated 2027-01-02 02:55 UTC)_
 <!-- TOPBOARD:END -->
 
 ## How it's built
